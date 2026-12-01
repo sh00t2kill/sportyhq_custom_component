@@ -7,16 +7,28 @@
         "data": {
           "session_cookie": "Session Cookie (sportyhq_v10)"
         }
+      },
+      "reauth_confirm": {
+        "title": "SportyHQ session expired",
+        "description": "SportyHQ rejected the stored session cookie. Log in to sportyhq.com in your browser (tick 'Remember me'), then copy the value of the cookie named **sportyhq_v10** from DevTools → Application → Cookies → www.sportyhq.com and paste it here.",
+        "data": {
+          "session_cookie": "Session Cookie (sportyhq_v10)"
+        }
       }
+    },
+    "abort": {
+      "reauth_successful": "The new session cookie was accepted."
     }
   },
   "options": {
     "step": {
       "init": {
-        "title": "Update SportyHQ Session Cookie",
-        "description": "Paste a fresh sportyhq_v10 cookie value if your session has expired.",
+        "title": "SportyHQ options",
+        "description": "Choose which teams and tournaments appear in the SportyHQ calendar. Nothing is included until you tick it. Teams and tournaments come from the Quick Links in your SportyHQ sidebar (use 'Manage' there to add more).\n\nPaste a fresh sportyhq_v10 cookie value if your session has expired.",
         "data": {
-          "session_cookie": "Session Cookie (sportyhq_v10)"
+          "session_cookie": "Session Cookie (sportyhq_v10)",
+          "teams": "Teams to show in the calendar",
+          "tournaments": "Tournaments to show in the calendar"
         }
       }
     }
